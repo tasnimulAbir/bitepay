@@ -29,3 +29,7 @@ src/
 Directions:
 1. npm install
 1. npm run dev 
+<img width="550" height="740" alt="Screenshot 2025-09-03 at 6 47 01 PM" src="https://github.com/user-attachments/assets/937e3941-ea7a-4ffb-b034-39a53c542403" />
+
+
+
